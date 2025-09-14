@@ -1,0 +1,5 @@
+- js way of element creation & append
+- script in body/ head/ html (defer, async)
+- cdn
+- crossorigin in cdn link
+- react dom lib
